@@ -31,7 +31,7 @@ When I'm not coding, I'm tinkering with my home server setup, building PCs, or g
 
 A free, community-made handbook for the **Zephyr RP** city. Pick what you want to craft and it tells you exactly what you need, how long it takes, and where to go, with maps and bench photos.
 
-✨ Crafting calculator · shopping-list planner · search · themes · works on your phone
+✨ Crafting calculator · shopping-list planner · search · 20+ themes & a theme maker · hidden secrets · works on your phone
 
 [![Open the guide](https://img.shields.io/badge/Open_the_guide-7c5cff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://uxmbra.github.io/zephyr-guide/)
 [![Repo](https://img.shields.io/badge/Repo-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/uxmbra/zephyr-guide)
@@ -51,7 +51,7 @@ A Windows app for saving Twitch VODs, highlights and clips at the **best quality
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 📥 YT Downloader
 
@@ -63,6 +63,19 @@ A simple Windows app for saving YouTube videos as **MP4 (up to 4K)** or **MP3 (3
 [![Repo](https://img.shields.io/badge/Repo-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/uxmbra/yt-downloader)
 
 </td>
+<td width="50%" valign="top">
+
+### 📒 Club Ledger
+
+A private web app for an RP club's officers to track weekly dues and fines. Sign in with Discord, mark who's paid, and every change is logged with who did it and why.
+
+✨ Discord sign-in · access levels per officer · automatic weekly close-off · full activity log with CSV export
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Private](https://img.shields.io/badge/Private_project-24292e?style=for-the-badge&logo=github&logoColor=white)
+
+</td>
 </tr>
 </table>
 
@@ -72,6 +85,7 @@ A simple Windows app for saving YouTube videos as **MP4 (up to 4K)** or **MP3 (3
 
 **Languages**
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -84,6 +98,9 @@ A simple Windows app for saving YouTube videos as **MP4 (up to 4K)** or **MP3 (3
 
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Portainer](https://img.shields.io/badge/Portainer-13BEF9?style=flat-square&logo=portainer&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![TrueNAS](https://img.shields.io/badge/TrueNAS-0095D5?style=flat-square&logo=truenas&logoColor=white)
 ![Ubiquiti](https://img.shields.io/badge/UniFi-0559C9?style=flat-square&logo=ubiquiti&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
@@ -95,7 +112,7 @@ A simple Windows app for saving YouTube videos as **MP4 (up to 4K)** or **MP3 (3
 
 ## 🏠 My homelab
 
-I run my own little "cloud" at home: a server that stores my files, runs my apps, and keeps an eye on itself. Here's what's on it and what each piece actually does:
+I run my own little "cloud" at home: a server that stores my files, runs my apps, and keeps an eye on itself. I also run a VPS whose Docker stacks deploy straight from a Git repo, so pushing a change is all it takes to update an app. Here's what's running and what each piece actually does:
 
 | | Service | In plain English |
 |:-:|---|---|
@@ -104,6 +121,7 @@ I run my own little "cloud" at home: a server that stores my files, runs my apps
 | 📡 | **UniFi** | Runs the home network: Wi-Fi, switches and firewall |
 | 📝 | **Trilium** | A personal wiki for notes, guides and ideas |
 | 🔄 | **Watchtower** | Keeps every app automatically up to date |
+| 🔔 | **Diun** | Lets me know when a newer version of an app is out |
 | 📊 | **Beszel & Grafana** | Live graphs of how everything's running, with alerts if something breaks |
 
 ---
